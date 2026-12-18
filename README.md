@@ -21,6 +21,18 @@ Version 1.1.0. Built with [JUCE](https://juce.com) 9 and CMake.
 | Formats | VST3 only |
 | Real-world use | Loaded and run through a test host. Not yet used in a DAW session, and the mouse interaction in the graph has not been tried by hand |
 
+## Download
+
+A ready-made installer for Apple Silicon Macs is on the [releases page](https://github.com/goutamadwant/Quell/releases/latest). It installs `Quell.vst3` into `/Library/Audio/Plug-Ins/VST3` and asks for an admin password.
+
+The installer is **not signed or notarized by Apple**, so macOS blocks it after a browser download. To open it, clear the download flag first:
+
+```bash
+xattr -d com.apple.quarantine ~/Downloads/Quell-1.1.0.pkg
+```
+
+Only do this for a file you got from this repository's releases page. If you would rather not, build from source as described next; a plug-in you build yourself triggers no warning.
+
 ## Build it on a Mac
 
 ### What you need
