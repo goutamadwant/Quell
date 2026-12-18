@@ -252,6 +252,6 @@ Building from source on each Mac, as described above, avoids the whole question.
 
 ## Licensing
 
-No licence has been chosen for Quell's own code yet.
+Quell is free software, released under the [GNU Affero General Public License, version 3](LICENSE). You may use, study, change and share it, provided that anything you distribute that is built from it is released under the same licence with its source code.
 
-JUCE, which Quell is built on, is dual licensed: free under the AGPLv3, or under a paid commercial licence. Distributing a closed-source build of Quell requires a commercial JUCE licence. See the [JUCE licence terms](https://github.com/juce-framework/JUCE/blob/master/LICENSE.md). VST is a trademark of Steinberg Media Technologies GmbH.
+JUCE, which Quell is built on, is dual licensed: free under the AGPLv3, or under a paid commercial licence. The AGPLv3 is what this project uses. Distributing a closed-source build would need both a commercial JUCE licence and permission from Quell's author. See the [JUCE licence terms](https://github.com/juce-framework/JUCE/blob/master/LICENSE.md). VST is a trademark of Steinberg Media Technologies GmbH.
